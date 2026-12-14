@@ -1,0 +1,72 @@
+.footer {
+  position: relative;
+  padding-block: var(--space-xs);
+  background-color: var(--color-bg-alt);
+  text-align: center; 
+  
+}
+
+.footer__title {
+  padding-top: var(--space-2xl);
+  margin-bottom: var(--space-lg);
+  font-size: var(--font-size-h2);
+}
+
+.footer__socials {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--space-lg);
+  gap: var(--space-lg);
+}
+
+.footer__nav {
+  border-top: 2px solid rgba(255, 255, 255, 0.2);
+  width: 100%; 
+  display: flex;
+  justify-content: flex-start; 
+  padding-left: var(--space-xl); 
+  margin-top: var(--space-xl);
+}
+
+.footer__menu {
+  display: flex;
+  flex-direction: column; 
+  gap: var(--space-sm);
+  align-items: flex-start; 
+}
+
+.footer__menu-link {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  transition: color 0.3s ease;
+}
+
+.footer__menu-link:hover {
+  color: var(--color-primary);
+}
+.footer__social-icon {
+  display: block;
+  width: clamp(24px, 4vw, 40px);
+  height: auto; 
+}
+
+.footer {
+    position: relative;
+    padding-top: 100px; 
+    padding-bottom: 40px;
+}
+
+
+
+.footer__wave {
+    display: block;
+    width: 100%;         /* Растягивает на всю ширину экрана */
+    height: 120px;       /* Задайте высоту волны (подберите на глаз) */
+    margin-top: -1px;    /* Убирает возможную белую полоску между блоками */
+    /* position: absolute; bottom: 100%; - ЭТО НУЖНО УДАЛИТЬ */
+}
+
+.footer .container {
+    padding-top: 40px;   /* Отступ для текста внутри футера */
+    padding-bottom: 40px;
+}

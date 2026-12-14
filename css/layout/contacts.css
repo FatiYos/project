@@ -1,0 +1,108 @@
+.contact-section {
+    padding: var(--space-xl) 0;
+    background-color: var(--color-bg);
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+}
+
+.contact-subtitle {
+    color: var(--color-text);
+    opacity: 0.8;
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    margin-bottom: var(--space-xl);
+    font-family: var(--font-family-ui);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    align-items: center; 
+    
+    border: 2px solid var(--color-text);
+    border-radius: var(--radius-md);
+    padding: var(--space-xl) var(--space-lg);
+    margin-bottom: var(--space-lg);
+}
+.contact-form__input {
+    width: 100%;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.5); 
+    border-radius: var(--radius-pill); 
+    padding: var(--space-sm) var(--space-lg);
+    color: var(--color-text);
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-sm);
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.contact-form__input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.contact-form__input:focus {
+    border-color: var(--color-primary);
+}
+
+
+
+.contact-form__btn:hover {
+    background-color: var(--сolor-primary-hover);
+}
+
+
+.success-message {
+    border: 2px solid var(--color-text);
+    border-radius: var(--radius-md);
+    padding: var(--space-2xl) var(--space-lg);
+    margin-bottom: var(--space-lg);
+}
+
+.success-message__text {
+    color: var(--color-text);
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--space-lg);
+    line-height: var(--line-height-tight);
+}
+
+
+
+
+
+.contact-info {
+    color: var(--color-text);
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-base);
+}
+
+.contact-info a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-info a:hover {
+    color: var(--color-primary);
+}
+
+.error-message {
+    display: block;
+    color: #e74c3c;
+    font-size: 13px;
+    margin-top: 4px;
+  }
+  
+  .input-error {
+    border-color: #e74c3c !important;
+  }
+  

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/main.css"> 
+    <title>Твоя идея — наша печать</title>
+</head>
+<body>
+
+    <header class="header">
+    <div class="container">
+        <a class="header__logo" href="#">
+            <img class="header__logo-image" src="img/logo.png" alt="Логотип">
+        </a>
+        <nav class="menu" id="mobileMenu" aria-label="Основная навигация">
+            <button class="menu__close" id="closeMenuBtn" aria-label="Закрыть меню">&#8592;</button>
+            <ul class="menu__list">
+                <li class="menu__item"><a class="menu__link" href="catalog.html">услуги</a></li>
+                <li class="menu__item"><a class="menu__link" href="contacts.html">контакты</a></li>
+                <li class="menu__item"><a class="menu__link" href="portfolio.html">портфолио</a></li>
+                <li class="menu__item"><a class="menu__link" href="calculator.html">рассчитать заказ</a></li>
+            </ul>
+        </nav>
+        <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+        </button>
+    </div>
+</header>
+
+    <main class="main">
+
+        <div class="hero" id="home">
+            <div class="slider-track">
+              <div class="slider" id="track">
+                    <div class="slide"><img src="img/слайдер1.jpg" ></div>
+                    <div class="slide"><img src="img/слайдер2.png" ></div>
+                    <div class="slide"><img src="img/слайдер3.jpg"></div>
+              </div>
+            <button class="slider-btn prev" id="prev" aria-label="Назад">&#10094;</button>
+            <button class="slider-btn next" id="next" aria-label="Вперёд">&#10095;</button>
+            <div class="slider-dots" id="dots"></div>
+            </div>
+        </div>
+
+        <div class="container">
+        <section class="services" id="services">
+            <h2 class="services__title">Что мы печатаем?</h2>
+            
+            <ul class="services__list">
+    
+    <li class="services__item">
+        <article class="service-card">
+            <figure class="service-card__figure">
+                <img class="service-card__image" src="img/визитки.jpg" alt="Визитки">
+                <figcaption class="service-card__title">ВИЗИТКИ</figcaption>
+            </figure>
+            <a href="calculator.html?service=visitki" class="service-card__button">заказать</a>
+        </article>
+    </li>
+   
+    <li class="services__item">
+        <article class="service-card">
+            <figure class="service-card__figure">
+                <img class="service-card__image" src="img/листовкигл.jpg" alt="Буклеты">
+                <figcaption class="service-card__title">ЛИСТОВКИ</figcaption>
+            </figure>
+            <a href="calculator.html?service=buklety" class="service-card__button">заказать</a>
+        </article>
+    </li>
+    
+    <li class="services__item">
+        <article class="service-card">
+            <figure class="service-card__figure">
+                <img class="service-card__image" src="img/купоны.jpg" alt="Купоны">
+                <figcaption class="service-card__title">КУПОНЫ</figcaption>
+            </figure>
+            <a href="calculator.html?service=kupony" class="service-card__button">заказать</a>
+        </article>
+    </li>
+    
+    <li class="services__item">
+        <article class="service-card">
+            <figure class="service-card__figure">
+                <img class="service-card__image" src="img/наклейкигл.jpg" alt="Наклейки">
+                <figcaption class="service-card__title">НАКЛЕЙКИ</figcaption>
+            </figure>
+            <a href="calculator.html?service=nakleyki" class="service-card__button">заказать</a>
+        </article>
+    </li>
+    
+    <li class="services__item">
+        <article class="service-card">
+            <figure class="service-card__figure">
+                <img class="service-card__image" src="img/кружкигл.jpg" alt="Кружки">
+                <figcaption class="service-card__title">КРУЖКИ</figcaption>
+            </figure>
+            <a href="calculator.html?service=kruzhki" class="service-card__button">заказать</a>
+        </article>
+    </li>
+    
+   
+    <li class="services__item">
+        <article class="service-card">
+            <figure class="service-card__figure">
+                <img class="service-card__image" src="img/пакетыгл.jpg" alt="Пакеты">
+                <figcaption class="service-card__title">ПАКЕТЫ</figcaption>
+            </figure>
+            <a href="calculator.html?service=pakety" class="service-card__button">заказать</a>
+        </article>
+    </li>
+</ul>
+<a class="services__more-btn" href="catalog.html">Далее</a>
+
+            <a class="services__button" type="button" href="catalog.html">подробнее</a>
+        </section>
+        </div>
+
+        <section class="advantages" id="advantages">
+    <h2 class="advantages__title">Почему стоит выбрать нас?</h2>
+    <div class="container">
+    <ul class="advantages__list">
+        <li class="advantages__item">
+            <article class="advantage scroll-hidden">
+                <img class="advantage__icon" src="img/free-icon-font-social-network.png" alt="Иконка палец вверх">
+                <h3 class="advantage__title">Тираж от 1 штуки — без переплат</h3>
+                <p class="advantage__text">Печатаем визитки от 1 экземпляра: тестовый образец, подарок или единичный проект.</p>
+            </article>
+        </li>
+        <li class="advantages__item">
+            <article class="advantage scroll-hidden">
+                <img class="advantage__icon" src="img/free-icon-font-handshake.png" alt="Иконка ручка">
+                <h3 class="advantage__title">Бесплатный макет</h3>
+                <p class="advantage__text">Разработаем макет бесплатно при заказе тиража. Учтем стиль, цвета и ваши пожелания.</p>
+            </article>
+        </li>
+        <li class="advantages__item">
+            <article class="advantage scroll-hidden">
+                <img class="advantage__icon" src="img/free-icon-font-coins.png" alt="Иконка монеты">
+                <h3 class="advantage__title">Прозрачные цены</h3>
+                <p class="advantage__text">Считаем стоимость сразу, без скрытых доплат. Цена в калькуляторе = цена в счете.</p>
+            </article>
+        </li>
+    </ul>
+    </div>
+</section>
+
+        <aside class="cta">
+            <a class="service-card__button" href="contacts.html">заявка</a>
+        </aside>
+
+    </main>
+
+    <footer class="footer" id="contacts">
+
+        <h2 class="footer__title">Мы в соцсетях</h2>
+        <ul class="footer__socials">
+            <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="Instagram">
+                    <img class="footer__social-icon" src="img/free-icon-font-instagram.png" alt="Instagram">
+                </a>
+            </li>
+            <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="Telegram">
+                    <img class="footer__social-icon" src="img/free-icon-font-telegram.png" alt="Telegram">
+                </a>
+            </li>
+            <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="ВКонтакте">
+                    <img class="footer__social-icon" src="img/free-icon-font-vk.png" alt="ВКонтакте">
+                </a>
+            </li>
+        </ul>
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+            <ul class="footer__menu">
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="#">Главная</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="contacts.html">Контакты</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="portfolio.html">О нас</a>
+                </li>
+            </ul>
+        </nav>
+    
+    </footer>
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Наверх">↑
+</button>
+  <script src="js/slider.js"></script>
+</body>
+</html>

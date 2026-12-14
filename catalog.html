@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог услуг — Your Idea</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a class="header__logo" href="index.html">
+                <img class="header__logo-image" src="img/logo.png" alt="Логотип">
+            </a>
+            <nav class="menu" id="mobileMenu" aria-label="Основная навигация">
+                <button class="menu__close" id="closeMenuBtn" aria-label="Закрыть меню">&#8592;</button>
+                <ul class="menu__list">
+                    <li class="menu__item"><a class="menu__link" href="catalog.html">услуги</a></li>
+                    <li class="menu__item"><a class="menu__link" href="contacts.html">контакты</a></li>
+                    <li class="menu__item"><a class="menu__link" href="portfolio.html">портфолио</a></li>
+                    <li class="menu__item"><a class="menu__link" href="calculator.html">рассчитать заказ</a></li>
+                </ul>
+            </nav>
+            <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="catalog">
+    <div class="container">
+
+        <div class="catalog__filters">
+            <button class="catalog__filter-btn active" data-filter="all">Все</button>
+            <button class="catalog__filter-btn" data-filter="print">Полиграфия</button>
+            <button class="catalog__filter-btn" data-filter="souvenirs">Сувениры</button>
+            <button class="catalog__filter-btn" data-filter="merch">Мерч</button>
+        </div>
+
+        
+        <div class="catalog-slider">
+            
+            <button class="catalog-arrow catalog-arrow--left" id="btnPrev" aria-label="Назад">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+
+            <div class="catalog-slider__track" id="sliderTrack">
+    <div class="catalog-card" data-category="print">
+        <div class="catalog-card__img-wrap"><img src="img/афиша каталог.jpg" alt="Афиши" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">АФИШИ</h3>
+        <a href="product.html?id=afishi" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="print">
+        <div class="catalog-card__img-wrap"><img src="img/визиткикаталог.jpg" alt="Визитки" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">ВИЗИТКИ</h3>
+        <a href="product.html?id=visitki" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="print">
+        <div class="catalog-card__img-wrap"><img src="img/буклеты каталог.jpg" alt="Буклеты" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">БУКЛЕТЫ</h3>
+        <a href="product.html?id=buklety" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="print">
+        <div class="catalog-card__img-wrap"><img src="img/купоны каталог.png" alt="Купоны" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">КУПОНЫ</h3>
+        <a href="product.html?id=kupony" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="print">
+        <div class="catalog-card__img-wrap"><img src="img/листовки.jpg" alt="Листовки" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">ЛИСТОВКИ</h3>
+        <a href="product.html?id=listovki" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="print">
+        <div class="catalog-card__img-wrap"><img src="img/обложки каталог.png" alt="Обложки" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">ОБЛОЖКИ</h3>
+        <a href="product.html?id=oblozhki" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="print">
+        <div class="catalog-card__img-wrap"><img src="img/наклейкикаталог.png" alt="Наклейки" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">НАКЛЕЙКИ</h3>
+        <a href="product.html?id=nakleyki" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="souvenirs">
+        <div class="catalog-card__img-wrap"><img src="img/кружкикаталог.png" alt="Кружки" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">КРУЖКИ</h3>
+        <a href="product.html?id=kruzhki" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="souvenirs">
+        <div class="catalog-card__img-wrap"><img src="img/магнитыкаталог.png" alt="Магниты" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">МАГНИТЫ</h3>
+        <a href="product.html?id=magnity" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="souvenirs">
+        <div class="catalog-card__img-wrap"><img src="img/пакетыкаталог.png" alt="Пакеты" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">ПАКЕТЫ</h3>
+        <a href="product.html?id=pakety" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="merch">
+        <div class="catalog-card__img-wrap"><img src="img/печать на одежде.png" alt="Печать на одежде" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">ПЕЧАТЬ НА ОДЕЖДЕ</h3>
+        <a href="product.html?id=odezhda" class="service-card__button">подробнее</a>
+    </div>
+    <div class="catalog-card" data-category="merch">
+        <div class="catalog-card__img-wrap"><img src="img/брендирование.png" alt="Брендирование" class="catalog-card__img"></div>
+        <h3 class="catalog-card__title">БРЕНДИРОВАНИЕ</h3>
+        <a href="product.html?id=brendirovanie" class="service-card__button">подробнее</a>
+    </div>
+</div>
+
+            
+            <button class="catalog-arrow catalog-arrow--right" id="btnNext" aria-label="Вперед">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+            
+        </div>
+    </div>
+</section>
+    </main>
+    <footer class="footer" id="contacts">
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+            <ul class="footer__menu">
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="index.html">Главная</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="contacts.html">Контакты</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="portfolio.html">О нас</a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+
+
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Наверх">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 20V4M12 4L5 11M12 4L19 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+   
+    <script src="js/slider.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+.service-card__button, 
+.services__button,
+.catalog-card__btn,
+.services__more-btn,
+.cta__button {
+  width: fit-content;
+  display: inline-flex; 
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-md);
+}
+
+.service-card__button:hover,
+.services__more-btn,
+.services__button:hover,
+.catalog-card__btn:hover,
+.cta__button:hover {
+  color: var(--color-primary-hover);
+}

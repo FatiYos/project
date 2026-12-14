@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор заказа — Your Idea</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+   
+    <header class="header">
+    <div class="container">
+        <a class="header__logo" href="index.html">
+            <img class="header__logo-image" src="img/logo.png" alt="Логотип">
+        </a>
+        <nav class="menu" id="mobileMenu" aria-label="Основная навигация">
+            <button class="menu__close" id="closeMenuBtn" aria-label="Закрыть меню">&#8592;</button>
+            <ul class="menu__list">
+                <li class="menu__item"><a class="menu__link" href="catalog.html">услуги</a></li>
+                <li class="menu__item"><a class="menu__link" href="contacts.html">контакты</a></li>
+                <li class="menu__item"><a class="menu__link" href="portfolio.html">портфолио</a></li>
+                <li class="menu__item"><a class="menu__link" href="#calculator">рассчитать заказ</a></li>
+            </ul>
+        </nav>
+        <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+        </button>
+    </div>
+</header>
+
+     <main class="main">
+        <section class="calculator">
+            <div class="container">
+                
+                <div class="calc-tabs">
+                    <button class="calc-tab active" data-tab="paper">Печать на бумаге</button>
+                    <button class="calc-tab" data-tab="other">Другое</button>
+                </div>
+
+               
+                <div class="calc-box">
+                    
+                    
+                    <div class="calc-filters active" id="filters-paper">
+                        <select id="paper-service" class="calc-select">
+                            <option value="afishi">услуга: Афиши</option>
+                            <option value="visitki">услуга: Визитки</option>
+                            <option value="buklety">услуга: Буклеты</option>
+                            <option value="kupony">услуга: Купоны</option>
+                            <option value="listovki">услуга: Листовки</option>
+                            <option value="oblozhki">услуга: Обложки</option>
+                            <option value="nakleyki">услуга: Наклейки</option>
+                        </select>
+                        <select id="paper-quantity" class="calc-select">
+                            <option value="100">тираж: 100 шт</option>
+                            <option value="500">тираж: 500 шт</option>
+                            <option value="1000">тираж: 1000 шт</option>
+                        </select>
+                        <select id="paper-format" class="calc-select">
+                            <option value="a6">формат: А6</option>
+                            <option value="a5">формат: А5</option>
+                            <option value="a4">формат: А4</option>
+                        </select>
+                        <select id="paper-type" class="calc-select">
+                            <option value="offset">тип бумаги: Офсет</option>
+                            <option value="coated">тип бумаги: Мелованная</option>
+                        </select>
+                        <select id="paper-density" class="calc-select">
+                            <option value="130">плотность: 130г</option>
+                            <option value="250">плотность: 250г</option>
+                            <option value="300">плотность: 300г</option>
+                        </select>
+                        <select id="paper-color" class="calc-select">
+                            <option value="4+0">цветность: 4+0</option>
+                            <option value="4+4">цветность: 4+4</option>
+                        </select>
+                        <select id="paper-extra" class="calc-select">
+                            <option value="none">дополнительные услуги: нет</option>
+                            <option value="lamination">дополнительные услуги: Ламинация</option>
+                        </select>
+                    </div>
+
+                    
+                    <div class="calc-filters" id="filters-other">
+                        <select id="other-service" class="calc-select">
+                            <option value="kruzhki">услуга: Кружки</option>
+                            <option value="magnity">услуга: Магниты</option>
+                            <option value="pakety">услуга: Пакеты</option>
+                            <option value="odezhda">услуга: Печать на одежде</option>
+                            <option value="brendirovanie">услуга: Брендирование</option>
+                        </select>
+                        <select id="other-quantity" class="calc-select">
+                            <option value="10">тираж: 10 шт</option>
+                            <option value="50">тираж: 50 шт</option>
+                            <option value="100">тираж: 100 шт</option>
+                        </select>
+                        <select id="other-size" class="calc-select">
+                            <option value="s">размер: S</option>
+                            <option value="m">размер: M</option>
+                            <option value="l">размер: L</option>
+                        </select>
+                        <select id="other-material" class="calc-select">
+                            <option value="standard">материал: Стандарт</option>
+                            <option value="premium">материал: Премиум</option>
+                        </select>
+                        <select id="other-application" class="calc-select">
+                            <option value="dtf">способ нанесения: DTF</option>
+                            <option value="silk">способ нанесения: Шелкография</option>
+                        </select>
+                        <select id="other-extra" class="calc-select">
+                            <option value="none">дополнительные услуги: нет</option>
+                            <option value="pack">дополнительные услуги: Упаковка</option>
+                        </select>
+                    </div>
+                    
+                    <button id="calcBtn" class="service-card__button">рассчитать</button>
+                </div>
+
+                
+                <div class="calc-total-wrap">
+                    <h2 class="calc-total-title">ИТОГОВАЯ СУММА:</h2>
+                    <div class="calc-total-price"><span id="totalPrice">0</span> ₽</div>
+                    
+                    <a href="contacts.html" id="checkoutBtn" class="service-card__button">ЗАЯВКА</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+    
+    <footer class="footer" id="contacts">
+        
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+            <ul class="footer__menu">
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="index.html">Главная</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="contacts.html">Контакты</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="portfolio.html">О нас</a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+
+    <script src="js/slider.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+.service-card {
+  background-color: var(--color-card); 
+    border-radius: var(--radius-md);
+    padding: var(--space-sm); 
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%; 
+    box-sizing: border-box; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card__title {
+    font-family: var(--font-family-heading);
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+    margin-top: var(--space-sm); 
+    margin-bottom: 0; 
+    color: var(--color-text); 
+    text-align: center;
+}
+.service-card__image {
+    width: 100%;
+    height: auto;
+    max-height: 140px; 
+    object-fit: contain; 
+    border-radius: var(--radius-md);
+    transition: transform 0.3s ease;
+  
+}
+
+.service-card__figure {
+    width: 100%;
+    margin: 0 0 var(--space-sm) 0;
+    padding: var(--space-sm);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center; 
+    box-sizing: border-box;
+    overflow: hidden; 
+}
+
+.service-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-md);
+}
+
+.service-card__image {
+  transition: transform 0.3s ease;
+  width: 100%;
+}
+
+.service-card:hover .service-card__image {
+  transform: scale(1.05);
+}
+
+.services__more-btn {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    
+    .services__list {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: var(--space-sm); 
+    }
+
+    
+    .services__item:nth-child(n+3) {
+        display: none;
+    }
+
+    
+    .services__more-btn {
+        display: inline-block;
+        margin: var(--space-lg) auto 0;
+        padding: 10px 24px;
+        background-color: var(--color-primary); 
+        color: var(--color-text); 
+        border: none;
+        border-radius: var(--radius-md);
+        cursor: pointer;
+    }
+
+    .service-card__title {
+        font-size: var(--font-size-xs, 14px); 
+    }
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты и заявка — Your Idea</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+    <div class="container">
+        <a class="header__logo" href="index.html">
+            <img class="header__logo-image" src="img/logo.png" alt="Логотип">
+        </a>
+        <nav class="menu" id="mobileMenu" aria-label="Основная навигация">
+            <button class="menu__close" id="closeMenuBtn" aria-label="Закрыть меню">&#8592;</button>
+            <ul class="menu__list">
+                <li class="menu__item"><a class="menu__link" href="catalog.html">услуги</a></li>
+                <li class="menu__item"><a class="menu__link" href="#contacts">контакты</a></li>
+                <li class="menu__item"><a class="menu__link" href="portfolio.html">портфолио</a></li>
+                <li class="menu__item"><a class="menu__link" href="calculator.html">рассчитать заказ</a></li>
+            </ul>
+        </nav>
+        <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+        </button>
+    </div>
+</header>
+
+
+    <main class="main">
+        <section class="contact-section">
+          <div class="container">
+            <div class="contact-wrapper">
+      
+              <div id="formContainer">
+                <p class="contact-subtitle">
+                  Есть вопрос или предложение? Заполните форму, и мы вернемся к вам с ответом.<br>
+                  Также вы всегда можете связаться с нами напрямую по контактам ниже.
+                </p>
+      
+                <form class="contact-form" id="contactForm" novalidate>
+                  <div class="form-field">
+                    <input type="text" name="name" id="nameInput" placeholder="ФИО" class="contact-form__input">
+                    <span class="error-message" id="nameError"></span>
+                  </div>
+      
+                  <div class="form-field">
+                    <input type="text" name="contact" id="contactInput" placeholder="Телефон или почта" class="contact-form__input">
+                    <span class="error-message" id="contactError"></span>
+                  </div>
+      
+                  <div class="form-field">
+                    <textarea name="comment" id="commentInput" rows="3" placeholder="Ваше сообщение" class="contact-form__input"></textarea>
+                    <span class="error-message" id="commentError"></span>
+                  </div>
+      
+                  <button type="submit" class="service-card__button">отправить</button>
+                </form>
+              </div>
+      
+              <div id="successContainer" class="success-message" style="display: none;">
+                <p class="success-message__text">Отлично! Ожидайте ответа, до встречи)</p>
+                <a href="index.html" class="service-card__button">на главную</a>
+              </div>
+      
+              <div class="contact-info">
+                <p>Телефон: <a href="tel:+79990000000">7999xxxxxxx</a></p>
+                <p>Почта: <a href="mailto:example@mail.ru">example@mail.ru</a></p>
+              </div>
+      
+            </div>
+          </div>
+        </section>
+      </main>
+      
+
+   
+    <footer class="footer" id="contacts">
+        <ul class="footer__socials">
+            <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="Instagram">
+                    <img class="footer__social-icon" src="img/free-icon-font-instagram.png" alt="Instagram">
+                </a>
+            </li>
+            <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="Telegram">
+                    <img class="footer__social-icon" src="img/free-icon-font-telegram.png" alt="Telegram">
+                </a>
+            </li>
+            <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="ВКонтакте">
+                    <img class="footer__social-icon" src="img/free-icon-font-vk.png" alt="ВКонтакте">
+                </a>
+            </li>
+        </ul>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+            <ul class="footer__menu">
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="index.html">Главная</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="#">Контакты</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="portfolio.html">О нас</a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+
+   
+    <script src="js/slider.js"></script>
+
+    
+    
+    
+</body>
+</html>

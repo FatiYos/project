@@ -1,0 +1,97 @@
+.product {
+    padding: var(--space-xl) 0 var(--space-2xl);
+}
+
+.product__back {
+    display: inline-block;
+    color: var(--color-primary);
+    text-decoration: none;
+    margin-bottom: var(--space-lg);
+    font-size: var(--font-size-sm);
+    font-family: var(--font-family-ui);
+    transition: opacity 0.3s;
+}
+
+.product__back:hover {
+    opacity: 0.7;
+}
+
+.product__content {
+    display: flex;
+    gap: var(--space-xl);
+    align-items: flex-start;
+}
+
+.product__image-wrap {
+    width: 25%;
+    background-color: var(--color-bg);
+    border-radius: var(--radius-md);
+    padding: var(--space-lg);
+    border: 1px solid var(--color-card);
+}
+
+.product__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.product__info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product__title {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h2);
+    color: var(--color-text);
+    margin: 0 0 var(--space-md) 0;
+    text-transform: uppercase;
+}
+
+.product__desc {
+    color: var(--color-text);
+    opacity: 0.8;
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    margin-bottom: var(--space-lg);
+}
+
+.product__price {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    color: var(--color-primary);
+    font-weight: 700;
+    margin-bottom: var(--space-lg);
+    margin-top: auto; 
+}
+
+.product__btn {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    border: none;
+    border-radius: var(--radius-pill);
+    padding: var(--space-sm) var(--space-xl);
+    font-family: var(--font-family-ui);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: fit-content;
+}
+
+.product__btn:hover {
+    background-color: var(--сolor-primary-hover);
+}
+
+@media (max-width: 768px) {
+    .product__content {
+        flex-direction: column;
+        gap: var(--space-lg);
+    }
+    .product__image-wrap, .product__info {
+        width: 100%;
+    }
+}

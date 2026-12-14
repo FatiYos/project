@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информация о продукте — Your Idea</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    
+    <header class="header">
+    <div class="container">
+        <a class="header__logo" href="index.html">
+            <img class="header__logo-image" src="img/logo.png" alt="Логотип">
+        </a>
+        <nav class="menu" id="mobileMenu" aria-label="Основная навигация">
+            <button class="menu__close" id="closeMenuBtn" aria-label="Закрыть меню">&#8592;</button>
+            <ul class="menu__list">
+                <li class="menu__item"><a class="menu__link" href="catalog.html">услуги</a></li>
+                <li class="menu__item"><a class="menu__link" href="contacts.html">контакты</a></li>
+                <li class="menu__item"><a class="menu__link" href="portfolio.html">портфолио</a></li>
+                <li class="menu__item"><a class="menu__link" href="calculator.html">рассчитать заказ</a></li>
+            </ul>
+        </nav>
+        <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+        </button>
+    </div>
+</header>
+
+
+    <main class="main">
+    <section class="product">
+        <div class="container">
+            <a href="catalog.html" class="product__back">← Назад в каталог</a>
+            
+            <div class="product__content" id="productContent"></div>
+        </div>
+    </section>
+</main>
+    
+    <footer class="footer" id="contacts">
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+            <ul class="footer__menu">
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="index.html">Главная</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="contacts.html">Контакты</a>
+                </li>
+                <li class="footer__menu-item">
+                    <a class="footer__menu-link" href="portfolio.html">О нас</a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+
+    <script src="js/slider.js"></script>
+</body>
+</html>

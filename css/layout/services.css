@@ -1,0 +1,14 @@
+.services {
+     padding-block: var(--space-xl); 
+     text-align: center; }
+.services__title { 
+    font-size: var(--font-size-h2); 
+    margin-bottom: var(--space-lg); }
+.services__list { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, 
+    minmax(180px, 1fr)); 
+    gap: var(--space-md); 
+    margin-bottom: var(--space-lg); }
+
+

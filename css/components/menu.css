@@ -1,0 +1,14 @@
+.menu__list {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+.menu__item {
+    flex: 1; 
+    text-align: center;
+    
+}
+.menu__link {
+    display: block; 
+    font-size: var(--font-size-lg);
+}
