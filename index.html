@@ -34,11 +34,28 @@
 
         <div class="hero" id="home">
             <div class="slider-track">
-              <div class="slider" id="track">
-                    <div class="slide"><img src="img/слайдер1.jpg" ></div>
-                    <div class="slide"><img src="img/слайдер2.png" ></div>
-                    <div class="slide"><img src="img/слайдер3.jpg"></div>
-              </div>
+    
+    <!-- 1. Сначала слайдер с картинками -->
+    <div class="slider" id="track">
+      <div class="slide">
+        <picture>
+          <source media="(max-width: 768px)" srcset="img/слайдер1мал.jpg">
+          <img src="img/слайдер1.jpg" alt="">
+        </picture>
+      </div>
+      <div class="slide">
+        <picture>
+          <source media="(max-width: 768px)" srcset="img/слайдер2мал.jpg">
+          <img src="img/слайдер2.png" alt="">
+        </picture>
+      </div>
+      <div class="slide">
+        <picture>
+          <source media="(max-width: 768px)" srcset="img/слайдер3мал.jpg">
+          <img src="img/слайдер3.jpg" alt="">
+        </picture>
+      </div>
+    </div> 
             <button class="slider-btn prev" id="prev" aria-label="Назад">&#10094;</button>
             <button class="slider-btn next" id="next" aria-label="Вперёд">&#10095;</button>
             <div class="slider-dots" id="dots"></div>
