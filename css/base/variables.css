@@ -4,7 +4,7 @@
   --color-text: #ffffff;       
   --color-bg: #0B0B2E;   
   --color-border: #000000;
-  --color-card: #9747ff3b;
+  --color-card: rgba(18, 48, 243, 0.486);
 
   --font-family-body: "Rubik", system-ui, sans-serif;      
   --font-family-heading: "Rounded Mplus 1c", sans-serif;  
@@ -34,7 +34,8 @@
   --container-padding: 20px;    
 
   --radius-sm: 8px;       
-  --radius-md: 16px;      
+  --radius-md: 16px;  
+  --radius-lg: 32px;    
   --radius-pill: 999px;   
   
   --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
